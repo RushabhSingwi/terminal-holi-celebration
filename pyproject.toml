@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "holi-matrix"
+version = "1.0.0"
+description = "🎨 Holi Matrix — Festival of colors in your terminal. Like cmatrix, but with gulal!"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+authors = [
+    { name = "Rushabh" }
+]
+keywords = ["terminal", "animation", "holi", "colors", "matrix", "cli", "festival"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console :: Curses",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment",
+    "Topic :: Terminals",
+]
+
+[project.urls]
+Homepage = "https://github.com/AnairaAI/holi-matrix"
+Repository = "https://github.com/AnairaAI/holi-matrix"
+Issues = "https://github.com/AnairaAI/holi-matrix/issues"
+
+[project.scripts]
+holi-matrix = "holi_matrix:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
